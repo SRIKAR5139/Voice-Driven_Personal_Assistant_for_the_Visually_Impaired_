@@ -1,0 +1,8 @@
+whisper
+pyttsx3
+speechrecognition
+transformers
+torch
+scikit-learn
+requests
+pyaudio
